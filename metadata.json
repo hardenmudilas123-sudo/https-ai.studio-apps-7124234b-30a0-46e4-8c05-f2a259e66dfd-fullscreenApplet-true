@@ -1,0 +1,6 @@
+{
+  "name": "Samsung Galaxy S23 Ultra Web Simulator & Python Academy",
+  "description": "Un simulateur interactif du Samsung Galaxy S23 Ultra sous One UI, doté d'une application d'apprentissage Python Pro. Comprend un véritable IDE opérationnel basé sur WebAssembly (Pyodide), un inspecteur de variables en direct, et un pont de scripting permettant de piloter le S23 (appels, SMS, photos, fonds d'écran) par lignes de code réelles.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
